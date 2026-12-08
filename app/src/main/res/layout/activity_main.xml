@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#090A0E"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MagicPulse · HONOR X6c"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Cápsula dinámica con expansión inferior y ruta en vivo"
+        android:textColor="#9AA0B4"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnPermisoOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="1. Permitir mostrar sobre otras apps" />
+
+    <Button
+        android:id="@+id/btnPermisoNotif"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="2. Permitir leer notificaciones (Maps / Música)" />
+
+    <Button
+        android:id="@+id/btnToggleService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="3. Encender / Apagar Cápsula" />
+
+    <TextView
+        android:id="@+id/tvOffsetLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Posición vertical (Y): 12dp"
+        android:textColor="#E2E6F0"
+        android:textSize="14sp" />
+
+    <SeekBar
+        android:id="@+id/seekOffsetY"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:max="80"
+        android:progress="12" />
+
+    <Button
+        android:id="@+id/btnDemoRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Probar ruta en vivo (simulación)" />
+
+</LinearLayout>
